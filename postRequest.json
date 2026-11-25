@@ -1,0 +1,11 @@
+{
+    "firstname" : "shyam09",
+    "lastname" : "powalekar",
+    "totalprice" : 1500,
+    "depositpaid" : true,
+    "bookingdates" : {
+        "checkin" : "2026-11-16",
+        "checkout" : "2026-11-18"
+    },
+    "additionalneeds" : "Breakfast"
+}
